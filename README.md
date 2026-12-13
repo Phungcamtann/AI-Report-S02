@@ -17,7 +17,7 @@
 | :--- | :--- |
 | **Trường / Khoa** | Đại học UEH – Trường Công nghệ và Thiết kế – Khoa CNTT Kinh doanh |
 | **Học phần** | Trí tuệ nhân tạo (`26C1INF50904202`) – Lớp Chiều thứ 4 (`N1-406`) |
-| **Giảng viên hướng dẫn** | TS. Hồ Thị Thanh Tuyến |
+| **Giảng viên hướng dẫn** | ThS. Hồ Thị Thanh Tuyến |
 | **Đề tài** | **S02 – Tối ưu hóa đàn kiến (ACO) tìm đường thông qua vệt pheromone** |
 | **Nhóm thực hiện** | Nhóm 11: **Phùng Cẩm Tân** (`31241020320`), **Phạm Thiên Long** (`31241021371`), **Nguyễn Duy Thành Tài** (`31241020132`) |
 
